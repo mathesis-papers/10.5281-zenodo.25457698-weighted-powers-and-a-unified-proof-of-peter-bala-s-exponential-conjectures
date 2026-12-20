@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Weighted powers and a unified proof of Peter Bala's exponential conjectures following Prizmic, Volkopat and Squee451"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-20"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/bala-a119370-exponential?version=2"
+license: "CC-BY-4.0"

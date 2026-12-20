@@ -1,0 +1,23 @@
+{
+  "id": "bala-a119370-exponential",
+  "revision": 2,
+  "problem_ids": [
+    "bala-a119370-exponential"
+  ],
+  "topic": "Weighted powers and exponential identities for algebraic ordinary generating functions",
+  "title": "Weighted powers and a unified proof of Peter Bala's exponential conjectures following Prizmic, Volkopat and Squee451",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We give a Lagrange inversion proof of Peter Bala's exponential conjectures (OEIS Formula sections, 10 September 2024, A119370 rev. 37 line 16, A167638 rev. 24 line 10 and A129509 rev. 20 line 17), extending the results of Prizmic and Volkopat (28 November 2026) and Squee451 (29 November 2026). A weight in the first quadratic gives a finite formula for every positive integer power of its solution. The same coefficients explain a diagonal sum of a Schröder triangle.",
+  "summary": "A weighted Lagrange inversion formula for all positive powers explains the A133336 diagonal sums. A common Narayana identity recovers Bala’s three exponential formulas and Hanna’s A105633 identity. The note also determines both families of pendular diagonals.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/6bfc394bbd5147de839dd2116b985b438fcae8cf/D5/S3/Combinatorics/PowerSeries/BalaA119370Exponential.lean#L340"
+}
