@@ -5,13 +5,15 @@
 We give a Lagrange inversion proof of Peter Bala's exponential conjectures (OEIS Formula sections, 10 September 2024, A119370 rev. 37 line 16, A167638 rev. 24 line 10 and A129509 rev. 20 line 17), extending the results of Prizmic and Volkopat (28 November 2026) and Squee451 (29 November 2026). A weight in the first quadratic gives a finite formula for every positive integer power of its solution. The same coefficients explain a diagonal sum of a Schröder triangle.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25457699](https://doi.org/10.5281/zenodo.25457699)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25457698](https://doi.org/10.5281/zenodo.25457698)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [bala-a119370-exponential](https://mathesis-omega-research.apps.chrono-ai.fun/papers/bala-a119370-exponential?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Weighted powers and a unified proof of Peter Bala's exponential conjectures following Prizmic, Volkopat and Squee451. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/bala-a119370-exponential?version=2
+Haobo Ma, Wenlin Zhang (2026). Weighted powers and a unified proof of Peter Bala's exponential conjectures following Prizmic, Volkopat and Squee451. Mathesis, version 2. https://doi.org/10.5281/zenodo.25457699
 
 ## Statement progress
 
